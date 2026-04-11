@@ -30,7 +30,7 @@ const helpCategories = [
   {
     title: "Getting Started",
     icon: HelpCircle,
-    description: "Learn the basics of NexusAI",
+    description: "Learn the basics of Freeklix",
     articles: ["Creating your profile", "Finding projects", "Submitting proposals"]
   },
   {
@@ -84,9 +84,9 @@ export default function HelpPage() {
         <div className="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-lg gradient-brand flex items-center justify-center">
-              <span className="text-xs font-bold text-white">N</span>
+              <span className="text-xs font-bold text-white">F</span>
             </div>
-            <span className="text-lg font-semibold text-gradient">NexusAI</span>
+            <span className="text-lg font-semibold text-gradient">Freeklix</span>
           </Link>
           <Button variant="outline" asChild>
             <Link href="/">

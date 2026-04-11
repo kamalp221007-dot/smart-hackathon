@@ -84,9 +84,9 @@ export function Logo({
             strokeLinejoin="round"
           />
           
-          {/* Inner N shape - stylized */}
+          {/* Inner F shape - stylized */}
           <path 
-            d="M16 32V16L24 28L32 16V32" 
+            d="M16 16V32 M16 16H32 M16 24H28" 
             fill="none"
             stroke="url(#logoGradient)"
             strokeWidth="3"
@@ -98,13 +98,13 @@ export function Logo({
           {/* Neural network nodes */}
           <circle cx="16" cy="16" r="3" fill="url(#logoGradient)" />
           <circle cx="32" cy="16" r="3" fill="url(#logoGradient)" />
-          <circle cx="24" cy="28" r="3" fill="url(#logoGradient)" />
+          <circle cx="28" cy="24" r="3" fill="url(#logoGradient)" />
           <circle cx="16" cy="32" r="2.5" fill="url(#logoGradient)" />
-          <circle cx="32" cy="32" r="2.5" fill="url(#logoGradient)" />
           
           {/* Connection lines between nodes */}
           <line x1="16" y1="16" x2="32" y2="16" stroke="url(#logoGradient)" strokeWidth="1" opacity="0.4" />
-          <line x1="16" y1="32" x2="32" y2="32" stroke="url(#logoGradient)" strokeWidth="1" opacity="0.4" />
+          <line x1="16" y1="24" x2="28" y2="24" stroke="url(#logoGradient)" strokeWidth="1" opacity="0.4" />
+          <line x1="16" y1="16" x2="16" y2="32" stroke="url(#logoGradient)" strokeWidth="1" opacity="0.4" />
         </svg>
         
         {/* Subtle glow effect */}
@@ -133,12 +133,11 @@ export function Logo({
             "font-bold tracking-tight leading-none",
             text
           )}>
-            <span className="text-gradient-vibrant">Nexus</span>
-            <span className="text-foreground">AI</span>
+            <span className="text-gradient-vibrant">Freeklix</span>
           </span>
           {size === "xl" && (
             <span className="text-xs text-muted-foreground tracking-widest uppercase mt-0.5">
-              Professional Marketplace
+              Freelance Marketplace
             </span>
           )}
         </div>

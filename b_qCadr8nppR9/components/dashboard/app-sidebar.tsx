@@ -41,6 +41,7 @@ import {
 } from '@/components/ui/dropdown-menu'
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
 import { Badge } from '@/components/ui/badge'
+import { LogoutButton } from '@/components/logout-button'
 import { ThemeToggleSimple } from '@/components/theme-toggle'
 import type { UserRole } from '@/lib/types'
 
@@ -86,10 +87,10 @@ export function AppSidebar({ userRole, user }: AppSidebarProps) {
       <SidebarHeader className="p-4">
         <Link href="/" className="flex items-center gap-3 px-2">
           <div className="w-8 h-8 rounded-lg gradient-brand flex items-center justify-center flex-shrink-0">
-            <span className="text-xs font-bold text-white">N</span>
+            <span className="text-xs font-bold text-white">F</span>
           </div>
           <span className="text-lg font-semibold text-gradient group-data-[collapsible=icon]:hidden">
-            NexusAI
+            Freeklix
           </span>
         </Link>
       </SidebarHeader>
@@ -200,9 +201,11 @@ export function AppSidebar({ userRole, user }: AppSidebarProps) {
                   <ThemeToggleSimple />
                 </div>
                 <DropdownMenuSeparator />
-                <DropdownMenuItem className="text-destructive">
-                  <LogOut className="mr-2 h-4 w-4" />
-                  Log out
+                <DropdownMenuItem className="text-destructive p-0">
+                  <LogoutButton className="w-full justify-start text-destructive hover:text-destructive hover:bg-destructive/10">
+                    <LogOut className="mr-2 h-4 w-4" />
+                    Log out
+                  </LogoutButton>
                 </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>

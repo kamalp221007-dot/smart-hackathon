@@ -279,9 +279,9 @@ export default function ProfessionalOnboardingPage() {
       <header className="p-6 md:p-8">
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 rounded-lg gradient-brand flex items-center justify-center">
-            <span className="text-sm font-bold text-white">N</span>
+            <span className="text-sm font-bold text-white">F</span>
           </div>
-          <span className="text-lg font-semibold text-gradient">NexusAI</span>
+          <span className="text-lg font-semibold text-gradient">Freeklix</span>
         </div>
       </header>
 

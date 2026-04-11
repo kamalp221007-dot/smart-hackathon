@@ -188,7 +188,7 @@ export function RoleSelection() {
           >
             <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-3 text-balance">
               How would you like to use{' '}
-              <span className="text-gradient-vibrant">NexusAI</span>?
+              <span className="text-gradient-vibrant">Freeklix</span>?
             </h1>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto text-pretty">
               Choose your primary role. You can always switch or add additional capabilities later.
@@ -258,8 +258,8 @@ export function RoleSelection() {
                     boxShadow: '0 20px 40px -10px oklch(0.72 0.17 195 / 0.4)'
                   }}
                 >
-                  <Link href={`/onboarding/${selectedRole}`} prefetch={false}>
-                    Get Started
+                  <Link href={`/auth/signup?role=${selectedRole}`} prefetch={false}>
+                    Sign Up
                     <ArrowRight className="w-5 h-5" />
                   </Link>
                 </Button>
@@ -272,11 +272,26 @@ export function RoleSelection() {
                     background: 'linear-gradient(135deg, #22d3ee, #3b82f6)'
                   }}
                 >
-                  Get Started
+                  Sign Up
                   <ArrowRight className="w-5 h-5" />
                 </Button>
               )}
             </motion.div>
+          </motion.div>
+
+          {/* Sign in link */}
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 0.6 }}
+            className="flex justify-center mt-4"
+          >
+            <p className="text-sm text-muted-foreground">
+              Already have an account?{' '}
+              <Link href="/auth/signin" className="text-primary hover:underline font-medium">
+                Sign in
+              </Link>
+            </p>
           </motion.div>
         </div>
       </main>

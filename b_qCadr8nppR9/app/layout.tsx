@@ -18,10 +18,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'NexusAI | Premium Professional Marketplace',
-  description: 'Connect with elite AI professionals or discover premium opportunities. Secure escrow, intelligent matching, seamless collaboration.',
-  keywords: ['AI marketplace', 'professional services', 'freelance AI', 'machine learning experts', 'secure payments'],
-  authors: [{ name: 'NexusAI' }],
+  title: 'Freeklix | Premium Freelance Marketplace',
+  description: 'Connect with elite freelancers or discover premium opportunities. Secure escrow, intelligent matching, seamless collaboration.',
+  keywords: ['freelance marketplace', 'professional services', 'freelancers', 'secure payments'],
+  authors: [{ name: 'Freeklix' }],
   icons: {
     icon: [
       {

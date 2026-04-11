@@ -14,6 +14,7 @@ import {
 } from '@/components/ui/dropdown-menu'
 import { Badge } from '@/components/ui/badge'
 import { mockNotifications } from '@/lib/mock-data'
+import { LogoutButton } from '@/components/logout-button'
 
 interface DashboardHeaderProps {
   title: string
@@ -90,6 +91,11 @@ export function DashboardHeader({ title, subtitle, action }: DashboardHeaderProp
             </DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>
+
+        {/* Logout */}
+        <LogoutButton variant="outline" size="sm">
+          Logout
+        </LogoutButton>
 
         {/* Custom action slot */}
         {action}

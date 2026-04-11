@@ -138,8 +138,7 @@ export function SplashScreen({ onComplete, duration = 2500 }: SplashScreenProps)
               className="text-center"
             >
               <h1 className="text-3xl md:text-4xl font-bold">
-                <span className="text-gradient-vibrant">Nexus</span>
-                <span className="text-foreground">AI</span>
+                <span className="text-gradient-vibrant">Freeklix</span>
               </h1>
               <motion.p
                 initial={{ opacity: 0 }}
